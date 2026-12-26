@@ -12,7 +12,9 @@ A bid team may find a submission deadline on one page, a security amount on anot
 
 Built by [Shah Fahad](https://github.com/fahad0335) for the **PSEB AI Engineering Bootcamp**. The project follows the path from page extraction to a working Streamlit application, with retrieval benchmarks, evidence validation and deployment checks.
 
-[Quick start](#quick-start) · [Walkthrough](#walkthrough) · [Architecture](#architecture) · [Modules](#modules) · [Evaluation](#evaluation) · [Verification](#verification) · [Deployment](#deployment) · [Limits and security](#limits-and-security) · [Author](#author)
+[Quick start](#quick-start) · [Walkthrough](#walkthrough) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Modules](#modules) · [Evaluation](#evaluation) · [Verification](#verification) · [Deployment](#deployment) · [Limits and security](#limits-and-security) · [Author](#author)
+
+[![TenderAI upload page with the fictional campus network tender and the PDF uploader](assets/screenshots/upload.png)](assets/screenshots/upload.png)
 
 ## Quick start
 
@@ -28,30 +30,30 @@ Follow the local URL printed in the terminal. Select **Open sample tender**. The
 
 ## Walkthrough
 
-<table>
-<tr>
-<td width="55%" valign="top">
+### Find the bid security clause
 
-### Try a question with a verifiable answer
+Open the fictional [Campus network upgrade PDF](modules/m09_dashboard/assets/metro-connectivity.pdf) and ask **How much bid security is required?** with hybrid search. The first result points to **page 2**. Check clause 2.1 for **PKR 250,000**, the type of guarantee and its validity period. Switch to BM25 or FAISS to compare the order of results.
 
-Open the fictional **Campus network upgrade** tender. Ask **How much bid security is required?** with hybrid search.
+[![Three hybrid search results alongside the original PDF with the bid security clause highlighted on page 2](assets/screenshots/hybrid-search.png)](assets/screenshots/hybrid-search.png)
 
-The first result should point to **page 2**. Read clause 2.1 to confirm **PKR 250,000** and the submission instructions.
+Try the submission deadline on page 1 and payment schedule on page 3. [Inspect the rendered evidence at full resolution](assets/diagrams/sample-evidence.png).
 
-Try the submission deadline on page 1 and payment schedule on page 3. Switch to BM25 or FAISS to compare the order of results.
+### Screenshots
 
-[Open the sample PDF](modules/m09_dashboard/assets/metro-connectivity.pdf)
+These captures come from a local Streamlit session using the bundled sample PDF and a fictional company, Harbor Networks. Automatic screening was off. Select any image to see it at full size.
 
-</td>
-<td width="45%" valign="top">
+| [Bid dashboard](assets/screenshots/dashboard.png) | [Company profile](assets/screenshots/company-profile.png) |
+| --- | --- |
+| [![Bid dashboard for Harbor Networks showing profile progress and local search](assets/screenshots/dashboard.png)](assets/screenshots/dashboard.png) | [![Company profile with fictional company details and financial records](assets/screenshots/company-profile.png)](assets/screenshots/company-profile.png) |
 
-[![Source preview of page 2 from the fictional tender with the retrieved bid security clause highlighted](assets/diagrams/sample-evidence.png)](assets/diagrams/sample-evidence.png)
+<details>
+<summary><strong>Manual eligibility review and export</strong></summary>
 
-*Source preview rendered by the workspace from the sample search result.*
+The reviewer saved the bank guarantee clause for further review. Four other suggestions remain open. The comparison can be downloaded even while the evidence is incomplete.
 
-</td>
-</tr>
-</table>
+[![Manual eligibility review with one pending check, four open suggestions and a download control](assets/screenshots/manual-review.png)](assets/screenshots/manual-review.png)
+
+</details>
 
 ### Choose a workflow
 
