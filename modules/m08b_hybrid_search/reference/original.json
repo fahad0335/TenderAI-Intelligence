@@ -1,0 +1,4227 @@
+{
+  "settings": {
+    "depth": 30,
+    "rrf_k": 60,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "passages": 163,
+    "gemini_k": 3
+  },
+  "metrics": {
+    "faiss": {
+      "n": 15,
+      "hit@1": 10,
+      "hit@3": 13,
+      "hit@5": 14,
+      "mrr@5": 0.7689
+    },
+    "keyword": {
+      "n": 15,
+      "hit@1": 14,
+      "hit@3": 15,
+      "hit@5": 15,
+      "mrr@5": 0.9556
+    },
+    "bm25": {
+      "n": 15,
+      "hit@1": 13,
+      "hit@3": 15,
+      "hit@5": 15,
+      "mrr@5": 0.9222
+    },
+    "rrf": {
+      "n": 15,
+      "hit@1": 11,
+      "hit@3": 15,
+      "hit@5": 15,
+      "mrr@5": 0.8556
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "question": "What is the mandatory minimum annual turnover required for eligibility?",
+      "pages": [
+        17
+      ],
+      "reference": "PKR 100 million in any one of the last three years. Bank or audited statement as proof.",
+      "section": "6.2(6)",
+      "ranks": {
+        "faiss": 2,
+        "keyword": 3,
+        "bm25": 3,
+        "rrf": 2
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.42684245
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 3,
+            "score": 0.38129389
+          },
+          {
+            "id": 95,
+            "page": 35,
+            "chunk": 80,
+            "start": 1,
+            "end": 32,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": null,
+            "score": 0.31817201
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 14,
+            "score": 0.31420481
+          },
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.30678624
+          }
+        ],
+        "keyword": [
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 28,
+            "page": 7,
+            "chunk": 15,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 10.81523745
+          },
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 9.93660663
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 3,
+            "score": 9.48329581
+          },
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 10,
+            "bm25_rank": 4,
+            "score": 8.16633122
+          },
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 26,
+            "bm25_rank": 5,
+            "score": 8.02407196
+          }
+        ],
+        "rrf": [
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 3,
+            "score": 0.03200205
+          },
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.03151365
+          },
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 10,
+            "bm25_rank": 4,
+            "score": 0.02991071
+          },
+          {
+            "id": 87,
+            "page": 29,
+            "chunk": 72,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 7,
+            "score": 0.02985075
+          }
+        ]
+      },
+      "search_ms": 6.17
+    },
+    {
+      "id": "Q02",
+      "question": "How much earnest money is required for the software lot?",
+      "pages": [
+        23
+      ],
+      "reference": "Lot 1 software requires PKR 1,000,000.",
+      "section": "9.8.7.1",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.51749545
+          },
+          {
+            "id": 13,
+            "page": 2,
+            "chunk": 3,
+            "start": 126,
+            "end": 142,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 18,
+            "score": 0.48789138
+          },
+          {
+            "id": 12,
+            "page": 2,
+            "chunk": 2,
+            "start": 132,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 7,
+            "score": 0.47726673
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 11,
+            "score": 0.46779668
+          },
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 8,
+            "score": 0.46495426
+          }
+        ],
+        "keyword": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 3,
+            "page": 2,
+            "chunk": 2,
+            "start": 28,
+            "end": 37,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 11,
+            "page": 2,
+            "chunk": 2,
+            "start": 113,
+            "end": 131,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 12,
+            "page": 2,
+            "chunk": 2,
+            "start": 132,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 19.31507147
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 14,
+            "bm25_rank": 2,
+            "score": 8.94246918
+          },
+          {
+            "id": 3,
+            "page": 2,
+            "chunk": 2,
+            "start": 28,
+            "end": 37,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 3,
+            "score": 5.79206665
+          },
+          {
+            "id": 21,
+            "page": 4,
+            "chunk": 9,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 19,
+            "bm25_rank": 4,
+            "score": 5.73358987
+          },
+          {
+            "id": 11,
+            "page": 2,
+            "chunk": 2,
+            "start": 113,
+            "end": 131,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 5,
+            "score": 5.62390334
+          }
+        ],
+        "rrf": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 12,
+            "page": 2,
+            "chunk": 2,
+            "start": 132,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 7,
+            "score": 0.03079839
+          },
+          {
+            "id": 11,
+            "page": 2,
+            "chunk": 2,
+            "start": 113,
+            "end": 131,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 5,
+            "score": 0.03053613
+          },
+          {
+            "id": 3,
+            "page": 2,
+            "chunk": 2,
+            "start": 28,
+            "end": 37,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 3,
+            "score": 0.03036577
+          },
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 8,
+            "score": 0.0300905
+          }
+        ]
+      },
+      "search_ms": 6.95
+    },
+    {
+      "id": "Q03",
+      "question": "Which cities must be covered by the firm's own or associate offices?",
+      "pages": [
+        17
+      ],
+      "reference": "Lahore, Karachi and Islamabad.",
+      "section": "6.2(4)",
+      "ranks": {
+        "faiss": 2,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 93,
+            "page": 33,
+            "chunk": 78,
+            "start": 1,
+            "end": 76,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 8,
+            "score": 0.39891449
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 1,
+            "score": 0.31816161
+          },
+          {
+            "id": 158,
+            "page": 70,
+            "chunk": 133,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 0.30664152
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 12,
+            "score": 0.29542089
+          },
+          {
+            "id": 96,
+            "page": 36,
+            "chunk": 81,
+            "start": 1,
+            "end": 17,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": null,
+            "score": 0.29259363
+          }
+        ],
+        "keyword": [
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 155,
+            "page": 69,
+            "chunk": 130,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 156,
+            "page": 69,
+            "chunk": 131,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 1,
+            "score": 12.48645329
+          },
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 2,
+            "score": 7.90589862
+          },
+          {
+            "id": 155,
+            "page": 69,
+            "chunk": 130,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 3,
+            "score": 7.90589862
+          },
+          {
+            "id": 158,
+            "page": 70,
+            "chunk": 133,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 5.42848194
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 5,
+            "score": 4.38011846
+          }
+        ],
+        "rrf": [
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 1,
+            "score": 0.03252247
+          },
+          {
+            "id": 158,
+            "page": 70,
+            "chunk": 133,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 0.03149802
+          },
+          {
+            "id": 93,
+            "page": 33,
+            "chunk": 78,
+            "start": 1,
+            "end": 76,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 8,
+            "score": 0.03109932
+          },
+          {
+            "id": 155,
+            "page": 69,
+            "chunk": 130,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 3,
+            "score": 0.03036577
+          },
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 2,
+            "score": 0.03001792
+          }
+        ]
+      },
+      "search_ms": 6.27
+    },
+    {
+      "id": "Q04",
+      "question": "How much bid security must a supplier provide for Lot 2 hardware?",
+      "pages": [
+        23
+      ],
+      "reference": "Lot 2 hardware requires PKR 2,000,000.",
+      "section": "9.8.7.2",
+      "ranks": {
+        "faiss": null,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 3
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 4,
+            "score": 0.58042502
+          },
+          {
+            "id": 64,
+            "page": 20,
+            "chunk": 49,
+            "start": 376,
+            "end": 411,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 23,
+            "score": 0.5541932
+          },
+          {
+            "id": 65,
+            "page": 21,
+            "chunk": 50,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": null,
+            "score": 0.48636135
+          },
+          {
+            "id": 15,
+            "page": 2,
+            "chunk": 3,
+            "start": 152,
+            "end": 160,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 26,
+            "score": 0.4780426
+          },
+          {
+            "id": 5,
+            "page": 2,
+            "chunk": 2,
+            "start": 57,
+            "end": 65,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": null,
+            "score": 0.47732669
+          }
+        ],
+        "keyword": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 20,
+            "page": 4,
+            "chunk": 8,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 21,
+            "page": 4,
+            "chunk": 9,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 11,
+            "bm25_rank": 1,
+            "score": 10.9406953
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 24,
+            "bm25_rank": 2,
+            "score": 8.27664346
+          },
+          {
+            "id": 21,
+            "page": 4,
+            "chunk": 9,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 3,
+            "score": 8.18361775
+          },
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 4,
+            "score": 7.97512458
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 5,
+            "score": 7.57698794
+          }
+        ],
+        "rrf": [
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 4,
+            "score": 0.03201844
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 5,
+            "score": 0.03053613
+          },
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 11,
+            "bm25_rank": 1,
+            "score": 0.03047795
+          },
+          {
+            "id": 11,
+            "page": 2,
+            "chunk": 2,
+            "start": 113,
+            "end": 131,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 6,
+            "score": 0.0290404
+          },
+          {
+            "id": 131,
+            "page": 60,
+            "chunk": 112,
+            "start": 1,
+            "end": 75,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 12,
+            "score": 0.02881426
+          }
+        ]
+      },
+      "search_ms": 6.08
+    },
+    {
+      "id": "Q05",
+      "question": "What minimum training duration is specified in the training and capacity building plan?",
+      "pages": [
+        16
+      ],
+      "reference": "At least three days of training.",
+      "section": "6.1.4",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.56715941
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.42184627
+          },
+          {
+            "id": 4,
+            "page": 2,
+            "chunk": 2,
+            "start": 38,
+            "end": 56,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 3,
+            "score": 0.41542351
+          },
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": null,
+            "score": 0.41261113
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 13,
+            "score": 0.36507392
+          }
+        ],
+        "keyword": [
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 43,
+            "page": 13,
+            "chunk": 28,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 4,
+            "page": 2,
+            "chunk": 2,
+            "start": 38,
+            "end": 56,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 29,
+            "page": 7,
+            "chunk": 16,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 41,
+            "page": 12,
+            "chunk": 26,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 14.99610325
+          },
+          {
+            "id": 43,
+            "page": 13,
+            "chunk": 28,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 2,
+            "score": 11.18692339
+          },
+          {
+            "id": 4,
+            "page": 2,
+            "chunk": 2,
+            "start": 38,
+            "end": 56,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 3,
+            "score": 10.56274118
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 7.23159388
+          },
+          {
+            "id": 29,
+            "page": 7,
+            "chunk": 16,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 5,
+            "score": 7.21459518
+          }
+        ],
+        "rrf": [
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.03175403
+          },
+          {
+            "id": 4,
+            "page": 2,
+            "chunk": 2,
+            "start": 38,
+            "end": 56,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 3,
+            "score": 0.03174603
+          },
+          {
+            "id": 43,
+            "page": 13,
+            "chunk": 28,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 2,
+            "score": 0.03128055
+          },
+          {
+            "id": 29,
+            "page": 7,
+            "chunk": 16,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 5,
+            "score": 0.03030999
+          }
+        ]
+      },
+      "search_ms": 6.02
+    },
+    {
+      "id": "Q06",
+      "question": "What general score and what conformity matrix score are needed to pass technical evaluation?",
+      "pages": [
+        18
+      ],
+      "reference": "At least 70% in general and 100% in the conformity matrix.",
+      "section": "6.4",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.52035177
+          },
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 0.44534642
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 0.37968385
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 0.37904236
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 9,
+            "score": 0.34513748
+          }
+        ],
+        "keyword": [
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 17.57085775
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 9,
+            "bm25_rank": 2,
+            "score": 14.91449884
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 9.5115826
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 9.40057442
+          },
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 8.61811618
+          }
+        ],
+        "rrf": [
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 47,
+            "page": 15,
+            "chunk": 32,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 0.03151365
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 0.03149802
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 4,
+            "score": 0.03149802
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 9,
+            "bm25_rank": 2,
+            "score": 0.03062179
+          }
+        ]
+      },
+      "search_ms": 6.56
+    },
+    {
+      "id": "Q07",
+      "question": "In which language must both technical and financial bids be written?",
+      "pages": [
+        22
+      ],
+      "reference": "Both bids must be in English.",
+      "section": "9.8",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.63901305
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.54995
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 11,
+            "score": 0.53034377
+          },
+          {
+            "id": 60,
+            "page": 19,
+            "chunk": 45,
+            "start": 126,
+            "end": 225,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 6,
+            "score": 0.51337379
+          },
+          {
+            "id": 124,
+            "page": 54,
+            "chunk": 105,
+            "start": 1,
+            "end": 46,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 10,
+            "score": 0.50998557
+          }
+        ],
+        "keyword": [
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 60,
+            "page": 19,
+            "chunk": 45,
+            "start": 126,
+            "end": 225,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 63,
+            "page": 20,
+            "chunk": 48,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 11.15920031
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 8,
+            "bm25_rank": 2,
+            "score": 9.79549217
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 3,
+            "score": 8.29172671
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 8.19552149
+          },
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 5,
+            "score": 6.93167923
+          }
+        ],
+        "rrf": [
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.03175403
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 8,
+            "bm25_rank": 2,
+            "score": 0.03083491
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 3,
+            "score": 0.03079839
+          },
+          {
+            "id": 60,
+            "page": 19,
+            "chunk": 45,
+            "start": 126,
+            "end": 225,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 6,
+            "score": 0.03077652
+          }
+        ]
+      },
+      "search_ms": 6.12
+    },
+    {
+      "id": "Q08",
+      "question": "How many calendar days from the contract award are allowed to finish installation and commissioning?",
+      "pages": [
+        23
+      ],
+      "reference": "The period is 60 calendar days from award.",
+      "section": "10.1",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.58656114
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 0.46218917
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 2,
+            "score": 0.45710659
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 10,
+            "score": 0.42188209
+          },
+          {
+            "id": 92,
+            "page": 32,
+            "chunk": 77,
+            "start": 126,
+            "end": 156,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 16,
+            "score": 0.4179467
+          }
+        ],
+        "keyword": [
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 18.08958901
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 2,
+            "score": 10.93551827
+          },
+          {
+            "id": 64,
+            "page": 20,
+            "chunk": 49,
+            "start": 376,
+            "end": 411,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 3,
+            "score": 7.7160548
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 4,
+            "score": 6.87515387
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 6.83809127
+          }
+        ],
+        "rrf": [
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 2,
+            "score": 0.03200205
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 5,
+            "score": 0.03151365
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 4,
+            "score": 0.03077652
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 10,
+            "score": 0.02991071
+          }
+        ]
+      },
+      "search_ms": 6.35
+    },
+    {
+      "id": "Q09",
+      "question": "Who must sign off during acceptance testing before delivery is complete?",
+      "pages": [
+        24
+      ],
+      "reference": "The NSHRDP technical lead and the lab coordinator.",
+      "section": "10.3",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.44154519
+          },
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 12,
+            "score": 0.3659578
+          },
+          {
+            "id": 6,
+            "page": 2,
+            "chunk": 2,
+            "start": 66,
+            "end": 75,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 13,
+            "score": 0.33907223
+          },
+          {
+            "id": 157,
+            "page": 69,
+            "chunk": 132,
+            "start": 376,
+            "end": 429,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": null,
+            "score": 0.32100463
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.31673491
+          }
+        ],
+        "keyword": [
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 18.03549689
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 9.58682059
+          },
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 3,
+            "score": 8.7170066
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 18,
+            "bm25_rank": 4,
+            "score": 6.03914623
+          },
+          {
+            "id": 85,
+            "page": 28,
+            "chunk": 70,
+            "start": 251,
+            "end": 328,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 5,
+            "score": 5.7199391
+          }
+        ],
+        "rrf": [
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.03151365
+          },
+          {
+            "id": 52,
+            "page": 16,
+            "chunk": 37,
+            "start": 251,
+            "end": 317,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 12,
+            "score": 0.03001792
+          },
+          {
+            "id": 72,
+            "page": 23,
+            "chunk": 57,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 12,
+            "bm25_rank": 3,
+            "score": 0.0297619
+          },
+          {
+            "id": 6,
+            "page": 2,
+            "chunk": 2,
+            "start": 66,
+            "end": 75,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 13,
+            "score": 0.02957165
+          }
+        ]
+      },
+      "search_ms": 6.3
+    },
+    {
+      "id": "Q10",
+      "question": "Until at least which year must the vendor keep software licensing terms valid?",
+      "pages": [
+        24
+      ],
+      "reference": "Through at least 2030.",
+      "section": "11.3",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 75,
+            "page": 24,
+            "chunk": 60,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.50571799
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 0.48646235
+          },
+          {
+            "id": 29,
+            "page": 7,
+            "chunk": 16,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 10,
+            "score": 0.4465532
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 5,
+            "score": 0.43591473
+          },
+          {
+            "id": 28,
+            "page": 7,
+            "chunk": 15,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 12,
+            "score": 0.4178257
+          }
+        ],
+        "keyword": [
+          {
+            "id": 75,
+            "page": 24,
+            "chunk": 60,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 83,
+            "page": 28,
+            "chunk": 68,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 75,
+            "page": 24,
+            "chunk": 60,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 17.0478197
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 16.35501229
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 3,
+            "score": 12.82339693
+          },
+          {
+            "id": 83,
+            "page": 28,
+            "chunk": 68,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 13,
+            "bm25_rank": 4,
+            "score": 8.50111239
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 5,
+            "score": 7.90444756
+          }
+        ],
+        "rrf": [
+          {
+            "id": 75,
+            "page": 24,
+            "chunk": 60,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": true,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 0.03225806
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 5,
+            "score": 0.03100962
+          },
+          {
+            "id": 29,
+            "page": 7,
+            "chunk": 16,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 10,
+            "score": 0.03015873
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 3,
+            "score": 0.02995752
+          }
+        ]
+      },
+      "search_ms": 6.59
+    },
+    {
+      "id": "Q11",
+      "question": "What percentage of the contract value is required for the performance guarantee or bond?",
+      "pages": [
+        25
+      ],
+      "reference": "The performance guarantee is 10% of contract value.",
+      "section": "11.5",
+      "ranks": {
+        "faiss": 3,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 2
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 160,
+            "page": 71,
+            "chunk": 135,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 2,
+            "score": 0.48610836
+          },
+          {
+            "id": 57,
+            "page": 18,
+            "chunk": 42,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": null,
+            "score": 0.45393163
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 0.4398827
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 19,
+            "score": 0.4141461
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": null,
+            "score": 0.39884716
+          }
+        ],
+        "keyword": [
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 160,
+            "page": 71,
+            "chunk": 135,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 30,
+            "page": 7,
+            "chunk": 17,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 35,
+            "page": 9,
+            "chunk": 21,
+            "start": 126,
+            "end": 198,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 17.3149217
+          },
+          {
+            "id": 160,
+            "page": 71,
+            "chunk": 135,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 2,
+            "score": 16.83975867
+          },
+          {
+            "id": 64,
+            "page": 20,
+            "chunk": 49,
+            "start": 376,
+            "end": 411,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 3,
+            "score": 7.7160548
+          },
+          {
+            "id": 88,
+            "page": 29,
+            "chunk": 73,
+            "start": 251,
+            "end": 329,
+            "hit": false,
+            "faiss_rank": 27,
+            "bm25_rank": 4,
+            "score": 7.07689564
+          },
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 16,
+            "bm25_rank": 5,
+            "score": 6.87192554
+          }
+        ],
+        "rrf": [
+          {
+            "id": 160,
+            "page": 71,
+            "chunk": 135,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 2,
+            "score": 0.03252247
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 0.03226646
+          },
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 16,
+            "bm25_rank": 5,
+            "score": 0.02854251
+          },
+          {
+            "id": 56,
+            "page": 18,
+            "chunk": 41,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 19,
+            "score": 0.02828323
+          },
+          {
+            "id": 87,
+            "page": 29,
+            "chunk": 72,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 15,
+            "bm25_rank": 7,
+            "score": 0.02825871
+          }
+        ]
+      },
+      "search_ms": 6.42
+    },
+    {
+      "id": "Q12",
+      "question": "After a force majeure event, how many days are allowed for written notice?",
+      "pages": [
+        25
+      ],
+      "reference": "Written notice is due within 14 days after the event.",
+      "section": "12",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 2,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 78,
+            "page": 25,
+            "chunk": 63,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 0.56514633
+          },
+          {
+            "id": 79,
+            "page": 25,
+            "chunk": 64,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.53122377
+          },
+          {
+            "id": 80,
+            "page": 25,
+            "chunk": 65,
+            "start": 376,
+            "end": 487,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 0.51232946
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 2,
+            "score": 0.44963065
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 14,
+            "score": 0.40178269
+          }
+        ],
+        "keyword": [
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 78,
+            "page": 25,
+            "chunk": 63,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 80,
+            "page": 25,
+            "chunk": 65,
+            "start": 376,
+            "end": 487,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 73,
+            "page": 23,
+            "chunk": 58,
+            "start": 251,
+            "end": 391,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 79,
+            "page": 25,
+            "chunk": 64,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 80,
+            "page": 25,
+            "chunk": 65,
+            "start": 376,
+            "end": 487,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 19.76303425
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 2,
+            "score": 17.60087548
+          },
+          {
+            "id": 78,
+            "page": 25,
+            "chunk": 63,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 17.46967601
+          },
+          {
+            "id": 79,
+            "page": 25,
+            "chunk": 64,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 11.01461568
+          },
+          {
+            "id": 8,
+            "page": 2,
+            "chunk": 2,
+            "start": 85,
+            "end": 93,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 5,
+            "score": 9.95692364
+          }
+        ],
+        "rrf": [
+          {
+            "id": 78,
+            "page": 25,
+            "chunk": 63,
+            "start": 126,
+            "end": 275,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 0.03226646
+          },
+          {
+            "id": 80,
+            "page": 25,
+            "chunk": 65,
+            "start": 376,
+            "end": 487,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 1,
+            "score": 0.03226646
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 2,
+            "score": 0.03175403
+          },
+          {
+            "id": 79,
+            "page": 25,
+            "chunk": 64,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.03175403
+          },
+          {
+            "id": 8,
+            "page": 2,
+            "chunk": 2,
+            "start": 85,
+            "end": 93,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 5,
+            "score": 0.03030999
+          }
+        ]
+      },
+      "search_ms": 6.88
+    },
+    {
+      "id": "Q13",
+      "question": "Under the five-year experience requirement, how many similar projects must a bidder have implemented?",
+      "pages": [
+        15
+      ],
+      "reference": "At least three similar projects in the five-year window.",
+      "section": "6.1.3",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 49,
+            "page": 15,
+            "chunk": 34,
+            "start": 251,
+            "end": 309,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.63453698
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 0.62646317
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.52885514
+          },
+          {
+            "id": 5,
+            "page": 2,
+            "chunk": 2,
+            "start": 57,
+            "end": 65,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": null,
+            "score": 0.52069139
+          },
+          {
+            "id": 94,
+            "page": 34,
+            "chunk": 79,
+            "start": 1,
+            "end": 52,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 7,
+            "score": 0.51922101
+          }
+        ],
+        "keyword": [
+          {
+            "id": 49,
+            "page": 15,
+            "chunk": 34,
+            "start": 251,
+            "end": 309,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 50,
+            "page": 16,
+            "chunk": 35,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 51,
+            "page": 16,
+            "chunk": 36,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 49,
+            "page": 15,
+            "chunk": 34,
+            "start": 251,
+            "end": 309,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 29.59135692
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 12.91478098
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 3,
+            "score": 8.34614121
+          },
+          {
+            "id": 50,
+            "page": 16,
+            "chunk": 35,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 13,
+            "bm25_rank": 4,
+            "score": 8.04222831
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 7.98315114
+          }
+        ],
+        "rrf": [
+          {
+            "id": 49,
+            "page": 15,
+            "chunk": 34,
+            "start": 251,
+            "end": 309,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 58,
+            "page": 18,
+            "chunk": 43,
+            "start": 251,
+            "end": 293,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 2,
+            "score": 0.03225806
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.03125763
+          },
+          {
+            "id": 94,
+            "page": 34,
+            "chunk": 79,
+            "start": 1,
+            "end": 52,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 7,
+            "score": 0.03030999
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 3,
+            "score": 0.02995752
+          }
+        ]
+      },
+      "search_ms": 7.32
+    },
+    {
+      "id": "Q14",
+      "question": "In the B1 technical proposal submission form, what is the proposal validity period from advertisement?",
+      "pages": [
+        32
+      ],
+      "reference": "180 calendar days from the advertisement date.",
+      "section": "16.1 B1",
+      "ranks": {
+        "faiss": 5,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 2
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 0.64453387
+          },
+          {
+            "id": 92,
+            "page": 32,
+            "chunk": 77,
+            "start": 126,
+            "end": 156,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 11,
+            "score": 0.63994616
+          },
+          {
+            "id": 90,
+            "page": 31,
+            "chunk": 75,
+            "start": 1,
+            "end": 45,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.63554418
+          },
+          {
+            "id": 66,
+            "page": 21,
+            "chunk": 51,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 4,
+            "score": 0.61036682
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 5,
+            "bm25_rank": 1,
+            "score": 0.60369205
+          }
+        ],
+        "keyword": [
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 125,
+            "page": 55,
+            "chunk": 106,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 66,
+            "page": 21,
+            "chunk": 51,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 67,
+            "page": 21,
+            "chunk": 52,
+            "start": 251,
+            "end": 354,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 5,
+            "bm25_rank": 1,
+            "score": 19.16617423
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 2,
+            "score": 15.62907713
+          },
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 14.50429217
+          },
+          {
+            "id": 66,
+            "page": 21,
+            "chunk": 51,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 4,
+            "score": 14.47913917
+          },
+          {
+            "id": 90,
+            "page": 31,
+            "chunk": 75,
+            "start": 1,
+            "end": 45,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 12.80218511
+          }
+        ],
+        "rrf": [
+          {
+            "id": 126,
+            "page": 55,
+            "chunk": 107,
+            "start": 126,
+            "end": 185,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": 3,
+            "score": 0.03226646
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 5,
+            "bm25_rank": 1,
+            "score": 0.03177806
+          },
+          {
+            "id": 68,
+            "page": 22,
+            "chunk": 53,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 2,
+            "score": 0.03128055
+          },
+          {
+            "id": 90,
+            "page": 31,
+            "chunk": 75,
+            "start": 1,
+            "end": 45,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.03125763
+          },
+          {
+            "id": 66,
+            "page": 21,
+            "chunk": 51,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": 4,
+            "score": 0.03125
+          }
+        ]
+      },
+      "search_ms": 6.61
+    },
+    {
+      "id": "Q15",
+      "question": "What is the response window for non-critical issues under the post-deployment SLA?",
+      "pages": [
+        25,
+        14
+      ],
+      "reference": "Non-critical issues require a response within 72 hours.",
+      "section": "11.4",
+      "ranks": {
+        "faiss": 1,
+        "keyword": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 45,
+            "page": 14,
+            "chunk": 30,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.55756712
+          },
+          {
+            "id": 46,
+            "page": 14,
+            "chunk": 31,
+            "start": 126,
+            "end": 203,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 6,
+            "score": 0.48149472
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.43910307
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 0.4374572
+          },
+          {
+            "id": 85,
+            "page": 28,
+            "chunk": 70,
+            "start": 251,
+            "end": 328,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 13,
+            "score": 0.43207318
+          }
+        ],
+        "keyword": [
+          {
+            "id": 45,
+            "page": 14,
+            "chunk": 30,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 39,
+            "page": 11,
+            "chunk": 24,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 45,
+            "page": 14,
+            "chunk": 30,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 24.17077415
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 2,
+            "score": 20.92626535
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 13.24417814
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 4,
+            "score": 8.84034352
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 7.16261229
+          }
+        ],
+        "rrf": [
+          {
+            "id": 45,
+            "page": 14,
+            "chunk": 30,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 1,
+            "bm25_rank": 1,
+            "score": 0.03278689
+          },
+          {
+            "id": 77,
+            "page": 25,
+            "chunk": 62,
+            "start": 1,
+            "end": 150,
+            "hit": true,
+            "faiss_rank": 4,
+            "bm25_rank": 3,
+            "score": 0.03149802
+          },
+          {
+            "id": 46,
+            "page": 14,
+            "chunk": 31,
+            "start": 126,
+            "end": 203,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 6,
+            "score": 0.03128055
+          },
+          {
+            "id": 48,
+            "page": 15,
+            "chunk": 33,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": 5,
+            "score": 0.03125763
+          },
+          {
+            "id": 76,
+            "page": 24,
+            "chunk": 61,
+            "start": 251,
+            "end": 320,
+            "hit": false,
+            "faiss_rank": 7,
+            "bm25_rank": 2,
+            "score": 0.03105441
+          }
+        ]
+      },
+      "search_ms": 6.47
+    },
+    {
+      "id": "N01",
+      "question": "What is the cafeteria discount code for visitors attending the bid opening?",
+      "pages": [],
+      "reference": "No supporting information. Expected status is insufficient.",
+      "section": "control",
+      "ranks": {
+        "faiss": null,
+        "keyword": null,
+        "bm25": null,
+        "rrf": null
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 5,
+            "page": 2,
+            "chunk": 2,
+            "start": 57,
+            "end": 65,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": null,
+            "score": 0.43096942
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.32348874
+          },
+          {
+            "id": 13,
+            "page": 2,
+            "chunk": 3,
+            "start": 126,
+            "end": 142,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": null,
+            "score": 0.31910303
+          },
+          {
+            "id": 64,
+            "page": 20,
+            "chunk": 49,
+            "start": 376,
+            "end": 411,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": null,
+            "score": 0.31648988
+          },
+          {
+            "id": 12,
+            "page": 2,
+            "chunk": 2,
+            "start": 132,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": null,
+            "score": 0.30940199
+          }
+        ],
+        "keyword": [
+          {
+            "id": 54,
+            "page": 17,
+            "chunk": 39,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 59,
+            "page": 19,
+            "chunk": 44,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 60,
+            "page": 19,
+            "chunk": 45,
+            "start": 126,
+            "end": 225,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 10,
+            "bm25_rank": 1,
+            "score": 4.05766131
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 2,
+            "score": 3.58862592
+          },
+          {
+            "id": 60,
+            "page": 19,
+            "chunk": 45,
+            "start": 126,
+            "end": 225,
+            "hit": false,
+            "faiss_rank": 17,
+            "bm25_rank": 3,
+            "score": 3.45783263
+          },
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 3.29782757
+          },
+          {
+            "id": 124,
+            "page": 54,
+            "chunk": 105,
+            "start": 1,
+            "end": 46,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 5,
+            "score": 3.2710883
+          }
+        ],
+        "rrf": [
+          {
+            "id": 62,
+            "page": 20,
+            "chunk": 47,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": 4,
+            "score": 0.03175403
+          },
+          {
+            "id": 69,
+            "page": 22,
+            "chunk": 54,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 10,
+            "bm25_rank": 1,
+            "score": 0.03067916
+          },
+          {
+            "id": 71,
+            "page": 23,
+            "chunk": 56,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 9,
+            "bm25_rank": 2,
+            "score": 0.03062179
+          },
+          {
+            "id": 61,
+            "page": 20,
+            "chunk": 46,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 7,
+            "score": 0.03007689
+          },
+          {
+            "id": 124,
+            "page": 54,
+            "chunk": 105,
+            "start": 1,
+            "end": 46,
+            "hit": false,
+            "faiss_rank": 11,
+            "bm25_rank": 5,
+            "score": 0.02946912
+          }
+        ]
+      },
+      "search_ms": 6.37
+    },
+    {
+      "id": "N02",
+      "question": "What is the name of the winning vendor's pet cat?",
+      "pages": [],
+      "reference": "No supporting information. Expected status is insufficient.",
+      "section": "control",
+      "ranks": {
+        "faiss": null,
+        "keyword": null,
+        "bm25": null,
+        "rrf": null
+      },
+      "top5": {
+        "faiss": [
+          {
+            "id": 155,
+            "page": 69,
+            "chunk": 130,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 1,
+            "bm25_rank": null,
+            "score": 0.20577678
+          },
+          {
+            "id": 156,
+            "page": 69,
+            "chunk": 131,
+            "start": 251,
+            "end": 400,
+            "hit": false,
+            "faiss_rank": 2,
+            "bm25_rank": null,
+            "score": 0.15823807
+          },
+          {
+            "id": 5,
+            "page": 2,
+            "chunk": 2,
+            "start": 57,
+            "end": 65,
+            "hit": false,
+            "faiss_rank": 3,
+            "bm25_rank": null,
+            "score": 0.15179925
+          },
+          {
+            "id": 20,
+            "page": 4,
+            "chunk": 8,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 4,
+            "bm25_rank": null,
+            "score": 0.14157403
+          },
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.14128259
+          }
+        ],
+        "keyword": [
+          {
+            "id": 128,
+            "page": 57,
+            "chunk": 109,
+            "start": 1,
+            "end": 122,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 41,
+            "page": 12,
+            "chunk": 26,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 44,
+            "page": 13,
+            "chunk": 29,
+            "start": 126,
+            "end": 252,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          },
+          {
+            "id": 74,
+            "page": 24,
+            "chunk": 59,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": null,
+            "score": null
+          }
+        ],
+        "bm25": [
+          {
+            "id": 128,
+            "page": 57,
+            "chunk": 109,
+            "start": 1,
+            "end": 122,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 1,
+            "score": 6.04169691
+          },
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 4.67263309
+          },
+          {
+            "id": 160,
+            "page": 71,
+            "chunk": 135,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 3,
+            "score": 4.65439469
+          },
+          {
+            "id": 83,
+            "page": 28,
+            "chunk": 68,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 4,
+            "score": 4.38583153
+          },
+          {
+            "id": 53,
+            "page": 17,
+            "chunk": 38,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 5,
+            "score": 4.23851149
+          }
+        ],
+        "rrf": [
+          {
+            "id": 154,
+            "page": 69,
+            "chunk": 129,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 5,
+            "bm25_rank": 2,
+            "score": 0.03151365
+          },
+          {
+            "id": 92,
+            "page": 32,
+            "chunk": 77,
+            "start": 126,
+            "end": 156,
+            "hit": false,
+            "faiss_rank": 6,
+            "bm25_rank": 7,
+            "score": 0.03007689
+          },
+          {
+            "id": 75,
+            "page": 24,
+            "chunk": 60,
+            "start": 126,
+            "end": 275,
+            "hit": false,
+            "faiss_rank": 20,
+            "bm25_rank": 12,
+            "score": 0.02638889
+          },
+          {
+            "id": 91,
+            "page": 32,
+            "chunk": 76,
+            "start": 1,
+            "end": 150,
+            "hit": false,
+            "faiss_rank": 23,
+            "bm25_rank": 26,
+            "score": 0.0236761
+          },
+          {
+            "id": 128,
+            "page": 57,
+            "chunk": 109,
+            "start": 1,
+            "end": 122,
+            "hit": false,
+            "faiss_rank": null,
+            "bm25_rank": 1,
+            "score": 0.01639344
+          }
+        ]
+      },
+      "search_ms": 6.17
+    }
+  ],
+  "mean_hybrid_ms": 6.45,
+  "benchmark": "pseb-2025-v1",
+  "source": "https://techdestination.com/wp-content/uploads/2025/09/Final-RFP-.pdf",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "environment": "CPU, Python 3.12, PyMuPDF 1.26.6, sentence-transformers 5.7.0, faiss-cpu 1.16.1"
+}
