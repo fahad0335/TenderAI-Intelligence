@@ -1,0 +1,1010 @@
+{
+  "benchmark": "pseb-2025-v1",
+  "source": "https://techdestination.com/wp-content/uploads/2025/09/Final-RFP-.pdf",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "pages": 71,
+  "passages": 163,
+  "context_k": 3,
+  "retrieval": {
+    "faiss_rank": {
+      "n": 15,
+      "hit@1": 10,
+      "hit@3": 13,
+      "hit@5": 14,
+      "mrr@5": 0.7689
+    },
+    "keyword_rank": {
+      "n": 15,
+      "hit@1": 14,
+      "hit@3": 15,
+      "hit@5": 15,
+      "mrr@5": 0.9556
+    },
+    "primary_faiss_rank": {
+      "n": 15,
+      "hit@1": 9,
+      "hit@3": 12,
+      "hit@5": 14,
+      "mrr@5": 0.7189
+    },
+    "primary_keyword_rank": {
+      "n": 15,
+      "hit@1": 13,
+      "hit@3": 15,
+      "hit@5": 15,
+      "mrr@5": 0.9111
+    },
+    "mean_search_ms": 9.43
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "question": "What is the mandatory minimum annual turnover required for eligibility?",
+      "page": 17,
+      "section": "6.2(6)",
+      "accepted_pages": [
+        17
+      ],
+      "reference": "PKR 100 million in any one of the last three years. Bank or audited statement as proof.",
+      "faiss_rank": 2,
+      "keyword_rank": 3,
+      "primary_faiss_rank": 2,
+      "primary_keyword_rank": 3,
+      "search_ms": 13.68,
+      "top5": [
+        {
+          "page": 16,
+          "chunk": 37,
+          "start": 251,
+          "end": 317,
+          "cosine": 0.42684,
+          "matches_clause": false
+        },
+        {
+          "page": 17,
+          "chunk": 38,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.38129,
+          "matches_clause": true
+        },
+        {
+          "page": 35,
+          "chunk": 80,
+          "start": 1,
+          "end": 32,
+          "cosine": 0.31817,
+          "matches_clause": false
+        },
+        {
+          "page": 18,
+          "chunk": 43,
+          "start": 251,
+          "end": 293,
+          "cosine": 0.3142,
+          "matches_clause": false
+        },
+        {
+          "page": 18,
+          "chunk": 42,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.30679,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "How much earnest money is required for the software lot?",
+      "page": 23,
+      "section": "9.8.7.1",
+      "accepted_pages": [
+        23
+      ],
+      "reference": "Lot 1 software requires PKR 1,000,000.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.15,
+      "top5": [
+        {
+          "page": 23,
+          "chunk": 57,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.5175,
+          "matches_clause": true
+        },
+        {
+          "page": 2,
+          "chunk": 3,
+          "start": 126,
+          "end": 142,
+          "cosine": 0.48789,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 132,
+          "end": 150,
+          "cosine": 0.47727,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 46,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.4678,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 48,
+          "start": 251,
+          "end": 400,
+          "cosine": 0.46495,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "Which cities must be covered by the firm's own or associate offices?",
+      "page": 17,
+      "section": "6.2(4)",
+      "accepted_pages": [
+        17
+      ],
+      "reference": "Lahore, Karachi and Islamabad.",
+      "faiss_rank": 2,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 2,
+      "primary_keyword_rank": 1,
+      "search_ms": 9.5,
+      "top5": [
+        {
+          "page": 33,
+          "chunk": 78,
+          "start": 1,
+          "end": 76,
+          "cosine": 0.39891,
+          "matches_clause": false
+        },
+        {
+          "page": 17,
+          "chunk": 38,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.31816,
+          "matches_clause": true
+        },
+        {
+          "page": 70,
+          "chunk": 133,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.30664,
+          "matches_clause": false
+        },
+        {
+          "page": 18,
+          "chunk": 43,
+          "start": 251,
+          "end": 293,
+          "cosine": 0.29542,
+          "matches_clause": false
+        },
+        {
+          "page": 36,
+          "chunk": 81,
+          "start": 1,
+          "end": 17,
+          "cosine": 0.29259,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "How much bid security must a supplier provide for Lot 2 hardware?",
+      "page": 23,
+      "section": "9.8.7.2",
+      "accepted_pages": [
+        23
+      ],
+      "reference": "Lot 2 hardware requires PKR 2,000,000.",
+      "faiss_rank": null,
+      "keyword_rank": 1,
+      "primary_faiss_rank": null,
+      "primary_keyword_rank": 1,
+      "search_ms": 9.29,
+      "top5": [
+        {
+          "page": 20,
+          "chunk": 48,
+          "start": 251,
+          "end": 400,
+          "cosine": 0.58043,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 49,
+          "start": 376,
+          "end": 411,
+          "cosine": 0.55419,
+          "matches_clause": false
+        },
+        {
+          "page": 21,
+          "chunk": 50,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.48636,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 3,
+          "start": 152,
+          "end": 160,
+          "cosine": 0.47804,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 57,
+          "end": 65,
+          "cosine": 0.47733,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "What minimum training duration is specified in the training and capacity building plan?",
+      "page": 16,
+      "section": "6.1.4",
+      "accepted_pages": [
+        16
+      ],
+      "reference": "At least three days of training.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.89,
+      "top5": [
+        {
+          "page": 16,
+          "chunk": 36,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.56716,
+          "matches_clause": true
+        },
+        {
+          "page": 19,
+          "chunk": 44,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.42185,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 38,
+          "end": 56,
+          "cosine": 0.41542,
+          "matches_clause": false
+        },
+        {
+          "page": 16,
+          "chunk": 37,
+          "start": 251,
+          "end": 317,
+          "cosine": 0.41261,
+          "matches_clause": false
+        },
+        {
+          "page": 15,
+          "chunk": 33,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.36507,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "What general score and what conformity matrix score are needed to pass technical evaluation?",
+      "page": 18,
+      "section": "6.4",
+      "accepted_pages": [
+        18
+      ],
+      "reference": "At least 70% in general and 100% in the conformity matrix.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 9.26,
+      "top5": [
+        {
+          "page": 18,
+          "chunk": 42,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.52035,
+          "matches_clause": true
+        },
+        {
+          "page": 15,
+          "chunk": 32,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.44535,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 47,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.37968,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 46,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.37904,
+          "matches_clause": false
+        },
+        {
+          "page": 19,
+          "chunk": 44,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.34514,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "In which language must both technical and financial bids be written?",
+      "page": 22,
+      "section": "9.8",
+      "accepted_pages": [
+        22
+      ],
+      "reference": "Both bids must be in English.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.28,
+      "top5": [
+        {
+          "page": 22,
+          "chunk": 54,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.63901,
+          "matches_clause": true
+        },
+        {
+          "page": 20,
+          "chunk": 47,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.54995,
+          "matches_clause": false
+        },
+        {
+          "page": 22,
+          "chunk": 53,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.53034,
+          "matches_clause": false
+        },
+        {
+          "page": 19,
+          "chunk": 45,
+          "start": 126,
+          "end": 225,
+          "cosine": 0.51337,
+          "matches_clause": false
+        },
+        {
+          "page": 54,
+          "chunk": 105,
+          "start": 1,
+          "end": 46,
+          "cosine": 0.50999,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "How many calendar days from the contract award are allowed to finish installation and commissioning?",
+      "page": 23,
+      "section": "10.1",
+      "accepted_pages": [
+        23
+      ],
+      "reference": "The period is 60 calendar days from award.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.83,
+      "top5": [
+        {
+          "page": 23,
+          "chunk": 58,
+          "start": 251,
+          "end": 391,
+          "cosine": 0.58656,
+          "matches_clause": true
+        },
+        {
+          "page": 18,
+          "chunk": 41,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.46219,
+          "matches_clause": false
+        },
+        {
+          "page": 55,
+          "chunk": 107,
+          "start": 126,
+          "end": 185,
+          "cosine": 0.45711,
+          "matches_clause": false
+        },
+        {
+          "page": 25,
+          "chunk": 62,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.42188,
+          "matches_clause": false
+        },
+        {
+          "page": 32,
+          "chunk": 77,
+          "start": 126,
+          "end": 156,
+          "cosine": 0.41795,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "Who must sign off during acceptance testing before delivery is complete?",
+      "page": 24,
+      "section": "10.3",
+      "accepted_pages": [
+        24
+      ],
+      "reference": "The NSHRDP technical lead and the lab coordinator.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.1,
+      "top5": [
+        {
+          "page": 24,
+          "chunk": 59,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.44155,
+          "matches_clause": true
+        },
+        {
+          "page": 16,
+          "chunk": 37,
+          "start": 251,
+          "end": 317,
+          "cosine": 0.36596,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 66,
+          "end": 75,
+          "cosine": 0.33907,
+          "matches_clause": false
+        },
+        {
+          "page": 69,
+          "chunk": 132,
+          "start": 376,
+          "end": 429,
+          "cosine": 0.321,
+          "matches_clause": false
+        },
+        {
+          "page": 23,
+          "chunk": 58,
+          "start": 251,
+          "end": 391,
+          "cosine": 0.31673,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "Until at least which year must the vendor keep software licensing terms valid?",
+      "page": 24,
+      "section": "11.3",
+      "accepted_pages": [
+        24
+      ],
+      "reference": "Through at least 2030.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 8.29,
+      "top5": [
+        {
+          "page": 24,
+          "chunk": 60,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.50572,
+          "matches_clause": true
+        },
+        {
+          "page": 24,
+          "chunk": 61,
+          "start": 251,
+          "end": 320,
+          "cosine": 0.48646,
+          "matches_clause": true
+        },
+        {
+          "page": 7,
+          "chunk": 16,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.44655,
+          "matches_clause": false
+        },
+        {
+          "page": 23,
+          "chunk": 58,
+          "start": 251,
+          "end": 391,
+          "cosine": 0.43591,
+          "matches_clause": false
+        },
+        {
+          "page": 7,
+          "chunk": 15,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.41783,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "What percentage of the contract value is required for the performance guarantee or bond?",
+      "page": 25,
+      "section": "11.5",
+      "accepted_pages": [
+        25
+      ],
+      "reference": "The performance guarantee is 10% of contract value.",
+      "faiss_rank": 3,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 3,
+      "primary_keyword_rank": 1,
+      "search_ms": 9.32,
+      "top5": [
+        {
+          "page": 71,
+          "chunk": 135,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.48611,
+          "matches_clause": false
+        },
+        {
+          "page": 18,
+          "chunk": 42,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.45393,
+          "matches_clause": false
+        },
+        {
+          "page": 25,
+          "chunk": 62,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.43988,
+          "matches_clause": true
+        },
+        {
+          "page": 18,
+          "chunk": 41,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.41415,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 47,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.39885,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "After a force majeure event, how many days are allowed for written notice?",
+      "page": 25,
+      "section": "12",
+      "accepted_pages": [
+        25
+      ],
+      "reference": "Written notice is due within 14 days after the event.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 10.13,
+      "top5": [
+        {
+          "page": 25,
+          "chunk": 63,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.56515,
+          "matches_clause": true
+        },
+        {
+          "page": 25,
+          "chunk": 64,
+          "start": 251,
+          "end": 400,
+          "cosine": 0.53122,
+          "matches_clause": false
+        },
+        {
+          "page": 25,
+          "chunk": 65,
+          "start": 376,
+          "end": 487,
+          "cosine": 0.51233,
+          "matches_clause": false
+        },
+        {
+          "page": 25,
+          "chunk": 62,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.44963,
+          "matches_clause": true
+        },
+        {
+          "page": 55,
+          "chunk": 107,
+          "start": 126,
+          "end": 185,
+          "cosine": 0.40178,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "Under the five-year experience requirement, how many similar projects must a bidder have implemented?",
+      "page": 15,
+      "section": "6.1.3",
+      "accepted_pages": [
+        15
+      ],
+      "reference": "At least three similar projects in the five-year window.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 1,
+      "primary_keyword_rank": 1,
+      "search_ms": 10.24,
+      "top5": [
+        {
+          "page": 15,
+          "chunk": 34,
+          "start": 251,
+          "end": 309,
+          "cosine": 0.63454,
+          "matches_clause": true
+        },
+        {
+          "page": 18,
+          "chunk": 43,
+          "start": 251,
+          "end": 293,
+          "cosine": 0.62646,
+          "matches_clause": false
+        },
+        {
+          "page": 15,
+          "chunk": 33,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.52886,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 57,
+          "end": 65,
+          "cosine": 0.52069,
+          "matches_clause": false
+        },
+        {
+          "page": 34,
+          "chunk": 79,
+          "start": 1,
+          "end": 52,
+          "cosine": 0.51922,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "In the B1 technical proposal submission form, what is the proposal validity period from advertisement?",
+      "page": 32,
+      "section": "16.1 B1",
+      "accepted_pages": [
+        32
+      ],
+      "reference": "180 calendar days from the advertisement date.",
+      "faiss_rank": 5,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 5,
+      "primary_keyword_rank": 1,
+      "search_ms": 9.41,
+      "top5": [
+        {
+          "page": 55,
+          "chunk": 107,
+          "start": 126,
+          "end": 185,
+          "cosine": 0.64453,
+          "matches_clause": false
+        },
+        {
+          "page": 32,
+          "chunk": 77,
+          "start": 126,
+          "end": 156,
+          "cosine": 0.63995,
+          "matches_clause": false
+        },
+        {
+          "page": 31,
+          "chunk": 75,
+          "start": 1,
+          "end": 45,
+          "cosine": 0.63554,
+          "matches_clause": false
+        },
+        {
+          "page": 21,
+          "chunk": 51,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.61037,
+          "matches_clause": false
+        },
+        {
+          "page": 32,
+          "chunk": 76,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.60369,
+          "matches_clause": true
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "question": "What is the response window for non-critical issues under the post-deployment SLA?",
+      "page": 25,
+      "section": "11.4",
+      "accepted_pages": [
+        25,
+        14
+      ],
+      "reference": "Non-critical issues require a response within 72 hours.",
+      "faiss_rank": 1,
+      "keyword_rank": 1,
+      "primary_faiss_rank": 4,
+      "primary_keyword_rank": 3,
+      "search_ms": 10.86,
+      "top5": [
+        {
+          "page": 14,
+          "chunk": 30,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.55757,
+          "matches_clause": true
+        },
+        {
+          "page": 14,
+          "chunk": 31,
+          "start": 126,
+          "end": 203,
+          "cosine": 0.48149,
+          "matches_clause": false
+        },
+        {
+          "page": 15,
+          "chunk": 33,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.4391,
+          "matches_clause": false
+        },
+        {
+          "page": 25,
+          "chunk": 62,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.43746,
+          "matches_clause": true
+        },
+        {
+          "page": 28,
+          "chunk": 70,
+          "start": 251,
+          "end": 328,
+          "cosine": 0.43207,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "question": "What is the cafeteria discount code for visitors attending the bid opening?",
+      "page": null,
+      "section": "control",
+      "accepted_pages": [],
+      "reference": "No supporting information. Expected status is insufficient.",
+      "faiss_rank": null,
+      "keyword_rank": null,
+      "primary_faiss_rank": null,
+      "primary_keyword_rank": null,
+      "search_ms": 8.53,
+      "top5": [
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 57,
+          "end": 65,
+          "cosine": 0.43097,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 47,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.32349,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 3,
+          "start": 126,
+          "end": 142,
+          "cosine": 0.3191,
+          "matches_clause": false
+        },
+        {
+          "page": 20,
+          "chunk": 49,
+          "start": 376,
+          "end": 411,
+          "cosine": 0.31649,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 132,
+          "end": 150,
+          "cosine": 0.3094,
+          "matches_clause": false
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "question": "What is the name of the winning vendor's pet cat?",
+      "page": null,
+      "section": "control",
+      "accepted_pages": [],
+      "reference": "No supporting information. Expected status is insufficient.",
+      "faiss_rank": null,
+      "keyword_rank": null,
+      "primary_faiss_rank": null,
+      "primary_keyword_rank": null,
+      "search_ms": 9.48,
+      "top5": [
+        {
+          "page": 69,
+          "chunk": 130,
+          "start": 126,
+          "end": 275,
+          "cosine": 0.20578,
+          "matches_clause": false
+        },
+        {
+          "page": 69,
+          "chunk": 131,
+          "start": 251,
+          "end": 400,
+          "cosine": 0.15824,
+          "matches_clause": false
+        },
+        {
+          "page": 2,
+          "chunk": 2,
+          "start": 57,
+          "end": 65,
+          "cosine": 0.1518,
+          "matches_clause": false
+        },
+        {
+          "page": 4,
+          "chunk": 8,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.14157,
+          "matches_clause": false
+        },
+        {
+          "page": 69,
+          "chunk": 129,
+          "start": 1,
+          "end": 150,
+          "cosine": 0.14128,
+          "matches_clause": false
+        }
+      ]
+    }
+  ],
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "environment": "Python 3.12, PyMuPDF 1.26.6, sentence-transformers 5.7.0, faiss-cpu 1.16.1, CPU",
+  "note": "Reference retrieval run only. No Gemini calls or human grades are included."
+}
