@@ -1,0 +1,6 @@
+# Direct dependencies for the CPU search exercise on Python 3.12.
+numpy==2.3.5
+sentence-transformers==5.7.0
+transformers==4.57.6
+torch==2.11.0
+faiss-cpu==1.16.1

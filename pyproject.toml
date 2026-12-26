@@ -1,0 +1,27 @@
+[project]
+name = "tenderai-dashboard"
+version = "0.9.0"
+description = "Local tender retrieval, grounded Q&A and eligibility screening"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "streamlit==1.69.0",
+    "pymupdf==1.26.6",
+    "numpy==2.3.5",
+    "sentence-transformers==5.7.0",
+    "transformers==4.57.6",
+    "torch==2.11.0",
+    "faiss-cpu==1.16.1",
+    "google-genai==3.12.0",
+    "pydantic>=2.10,<3",
+    "python-dotenv==1.2.4",
+    "cryptography==51.0.1",
+    "pandas==3.1.2",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
