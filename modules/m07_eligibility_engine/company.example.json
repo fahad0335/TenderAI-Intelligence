@@ -1,0 +1,31 @@
+{
+  "name": "Fahad Technologies (fictional)",
+  "lot": "software",
+  "bidder_type": "single",
+  "years": [
+    {"turnover_pkr": 80000000, "proof": true},
+    {"turnover_pkr": 100000000, "proof": true},
+    {"turnover_pkr": 90000000, "proof": true}
+  ],
+  "projects_5y": 5,
+  "projects_3y": 3,
+  "experience_evidence": true,
+  "registration_proof": true,
+  "ntn_proof": true,
+  "gst_certificate": true,
+  "gst_statement_5y": true,
+  "office_lahore": true,
+  "office_karachi": true,
+  "office_islamabad": true,
+  "authorization_required": true,
+  "authorization_proof": true,
+  "standing_affidavit": true,
+  "tax_affidavit": true,
+  "all_lot_items_quoted": true,
+  "technical_epads_separate": true,
+  "financial_epads_separate": true,
+  "signed_stamped_checklist": true,
+  "delivery_undertaking": true,
+  "security_pkr": 1000000,
+  "security_paperwork": true
+}
