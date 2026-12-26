@@ -1,0 +1,610 @@
+/* Streamlit sets color-scheme on the app and sidebar. Keep the two palettes in sync
+   with config.toml, including on the first frame after an appearance change. */
+.stApp {
+  --ink: light-dark(#132f41, #eff6fa);
+  --slate: light-dark(#415c6d, #c6d8e4);
+  --muted: light-dark(#536b7b, #a7bfce);
+  --surface: light-dark(#fff, #132536);
+  --soft: light-dark(#f3f8fa, #192f42);
+  --line: light-dark(#d6e2e8, #30485a);
+  --control: light-dark(#bfcfd9, #476176);
+  --teal: light-dark(#00695c, #74e5cc);
+  --tint: light-dark(#e6f6f1, #153d3f);
+  --shadow: 0 3px 12px light-dark(#142f4107, #02070c15);
+  --focus: light-dark(#007466, #78e8d0);
+  --gutter: clamp(1.25rem, 3vw, 2.75rem);
+}
+.stApp .stMainBlockContainer {
+  max-width: 1320px;
+  padding: 1rem var(--gutter) 3rem;
+}
+.stApp .stMainBlockContainer :is(h1,h2,h3) {
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.stApp .stMainBlockContainer h1 { line-height: 1.2; padding: .3rem 0; }
+.stApp .stMainBlockContainer .stCaptionContainer { color: var(--muted); }
+.stApp .stMainBlockContainer hr { border-color: var(--line); }
+.stApp .stMainBlockContainer :is(.stSelectbox,.stTextInput,.stTextArea) {
+  min-width: 0;
+  max-width: 100%;
+}
+/* One frame per field. The icon, editable area and action share that frame. */
+.stApp :is(.stTextInput, .stSelectbox, .stTextArea) {
+  --field-fill: light-dark(#f7fafc, #0e1e2d);
+  --field-edge: var(--control);
+  --field-text: var(--ink);
+  --field-hint: var(--muted);
+  --field-focus: var(--focus);
+}
+.stApp .stSidebar :is(.stTextInput, .stSelectbox, .stTextArea) {
+  --field-fill: #18384b;
+  --field-edge: #45657a;
+  --field-text: #eef7fb;
+  --field-hint: #b4cedb;
+  --field-focus: #78e8d0;
+}
+.stApp :is(.stSelectbox,.stTextInput) div:has(> input:not([type="hidden"])),
+.stApp .stTextArea div:has(> textarea) {
+  min-width: 0;
+  min-height: 2.75rem;
+  background: var(--field-fill);
+  color: var(--field-text);
+  border: 1px solid var(--field-edge);
+  border-radius: .72rem !important;
+  box-shadow: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.stApp :is(.stSelectbox,.stTextInput,.stTextArea) div:has(> :is(input,textarea):focus) {
+  border-color: var(--field-focus);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--field-focus) 18%, transparent);
+}
+.stApp :is(.stSelectbox,.stTextInput,.stTextArea) div:has(> [aria-invalid="true"]) {
+  border-color: light-dark(#ac3143, #ff8993);
+}
+.stApp :is(.stTextInput,.stSelectbox) input:not([type="hidden"]),
+.stApp .stTextArea textarea {
+  min-width: 0;
+  appearance: none;
+  background: transparent !important;
+  color: var(--field-text);
+  caret-color: var(--field-focus);
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font: inherit;
+  font-size: .96rem;
+}
+.stApp :is(.stTextInput,.stSelectbox,.stTextArea) :is(input,textarea)::placeholder {
+  color: var(--field-hint);
+  opacity: 1;
+}
+.stApp :is(.stSelectbox,.stTextInput,.stTextArea) div:has(> :is(input,textarea):focus-visible) {
+  outline: 2px solid var(--field-focus);
+  outline-offset: 1px;
+}
+.stApp .stSelectbox input { text-overflow: ellipsis; }
+.stApp .stSelectbox div:has(> input[role=combobox]) { align-items: center; }
+.stApp .stSelectbox button[aria-label], .stApp .stTextInput button[aria-label],
+.stApp .stTooltipIcon button, .stApp .stFileUploader .stFileChip button,
+.stApp .stFileUploader button[aria-label="Add files"], .stApp .stMainMenu button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  appearance: none;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: .5rem !important;
+  box-shadow: none !important;
+  color: var(--field-hint, var(--muted));
+  padding: .35rem;
+  margin: 0;
+  min-width: 2rem;
+  min-height: 2rem;
+  cursor: pointer;
+}
+.stApp .stSelectbox button[aria-label="Open"], .stApp .stTextInput button[aria-pressed] {
+  align-self: center;
+  margin-inline-end: .3rem;
+  height: 2rem;
+}
+.stApp .stTooltipIcon button { min-width: 1.4rem; min-height: 1.4rem; padding: .1rem; }
+.stApp :is(.stTextInput,.stSelectbox,.stTooltipIcon,.stMainMenu) button[aria-label]:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent) !important;
+  color: var(--field-focus, var(--teal));
+}
+.stApp :is(.stTextInput,.stSelectbox,.stTooltipIcon,.stMainMenu,.stFileUploader) button:focus-visible {
+  outline: 2px solid var(--field-focus, var(--focus));
+  outline-offset: -2px;
+}
+
+/* Native segmented controls retain their pressed state and keyboard behavior. */
+.stApp .stButtonGroup :has(> button[data-variant="segmented_control"]) {
+  padding: .26rem;
+  border: 1px solid var(--line);
+  background: light-dark(#eaf0f4, #0b1927);
+  border-radius: .85rem;
+  gap: .28rem;
+}
+.stApp .stButtonGroup button[data-variant="segmented_control"] {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent !important;
+  margin: 0;
+  color: var(--slate);
+  border-radius: .62rem !important;
+  box-shadow: none;
+  min-height: 2.35rem;
+}
+.stApp .stButtonGroup button[data-variant="segmented_control"]:hover {
+  color: var(--ink);
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.stApp .stButtonGroup button[data-variant="segmented_control"]:is([aria-pressed="true"],[data-selected]) {
+  color: var(--teal);
+  background: var(--surface);
+  border-color: var(--control) !important;
+  box-shadow: 0 1px 3px #081c2e16;
+}
+.stApp .st-key-account_mode button[data-variant="segmented_control"] {
+  flex: 1 1 0;
+  min-height: 2.55rem;
+  font-weight: 600;
+}
+.stApp .st-key-account_mode button[data-variant="segmented_control"]:is([aria-pressed="true"],[data-selected]) {
+  background: #006f5d;
+  border-color: #006f5d !important;
+  color: white;
+}
+.stApp .st-key-account_mode button p { color: inherit; font-weight: 600; }
+
+/* Streamlit mounts its main menu in a portal outside .stApp. */
+.stApp .stMainMenu button[aria-haspopup="menu"] {
+  min-width: 2.55rem;
+  min-height: 2.55rem;
+  color: var(--slate);
+  background: var(--surface) !important;
+  border: 1px solid var(--control) !important;
+  border-radius: .68rem !important;
+}
+.stApp .stMainMenu button[aria-expanded=true] { color: var(--teal); background: var(--tint) !important; }
+.stMainMenuPopover {
+  border-radius: 1rem !important;
+  box-shadow: 0 12px 38px #040f202b, 0 3px 8px #040f2012;
+  max-width: calc(100vw - 1.5rem);
+}
+.stMainMenuPopover [role=menu] { padding: .45rem; }
+.stMainMenuPopover [role=group][aria-label="Theme"] {
+  display: flex;
+  gap: .32rem;
+  padding: .22rem;
+  margin-bottom: .32rem;
+  border-radius: .8rem;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.stMainMenuPopover button:is([role=menuitemradio],[role=menuitem],[role=menuitemcheckbox]) {
+  appearance: none;
+  box-shadow: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: .58rem !important;
+  padding: .65rem .8rem;
+  margin: 0;
+  line-height: 1.4;
+  min-height: 2.5rem;
+  font-size: .9rem;
+}
+.stMainMenuPopover button[role=menuitemradio] { flex: 1; gap: .35rem; font-size: .84rem; }
+.stMainMenuPopover [role=menu] button[role]:hover {
+  background: color-mix(in srgb, currentColor 9%, transparent) !important;
+}
+.stMainMenuPopover [role=menu] button[role=menuitemradio][aria-checked=true] {
+  background: #006f5d !important;
+  color: white !important;
+}
+.stMainMenuPopover button:focus-visible {
+  outline: 2px solid currentColor !important;
+  outline-offset: -3px;
+}
+
+/* The native menu stays reachable for Settings, appearance and sidebar controls. */
+.stApp .stAppHeader, .stApp .stAppToolbar {
+  background: transparent;
+  pointer-events: none;
+}
+.stApp .stAppHeader :is(button, a, [role=button]) { pointer-events: auto; }
+.stApp .stAppHeader { height: 4.5rem; }
+.stApp .st-key-topbar {
+  padding-inline-end: 3.25rem;
+  min-width: 0;
+  margin-bottom: .35rem;
+}
+.stApp:has(.stAppHeader [aria-controls="stSidebar"]) .st-key-topbar {
+  padding-inline-start: 5.5rem;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-height: 2.6rem;
+  font-weight: 650;
+  font-size: .97rem;
+  color: var(--ink);
+}
+.breadcrumb span { font-weight: 450; color: var(--muted); }
+.breadcrumb i { font-style: normal; color: var(--muted); opacity: .6; }
+
+/* Keep the native radio inputs, selection semantics and arrow-key behavior. */
+.stApp .st-key-route [role="radiogroup"] {
+  align-items: stretch;
+  gap: .32rem;
+  width: 100%;
+}
+.stApp .st-key-route [role="radiogroup"] label {
+  width: 100%;
+  min-height: 2.9rem;
+  justify-content: center;
+  padding: .7rem .95rem;
+  border-radius: .75rem;
+  color: #c3d7e4;
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease;
+}
+.stApp .st-key-route [role="radiogroup"] label > :nth-child(2) { background: transparent; }
+.stApp .st-key-route [role="radiogroup"] label div:first-child:has(> div:only-child:empty) {
+  display: none;
+}
+.stApp .st-key-route [role="radiogroup"] label p {
+  display: flex;
+  align-items: center;
+  column-gap: .85rem;
+  font-size: .97rem;
+  font-weight: 540;
+  color: inherit;
+  line-height: 1.4;
+}
+.stApp .st-key-route [role="radiogroup"] label:hover { background: #173a4e; color: white; }
+.stApp .st-key-route [role="radiogroup"] label[data-selected] {
+  background: #17484e;
+  box-shadow: inset 3px 0 0 #5ae1bf;
+  color: #edfffc;
+}
+.stApp .st-key-route label[data-selected] p span { color: #80edd3; }
+.stApp .st-key-route label[data-focus-visible] { outline: 2px solid #97fce4; outline-offset: 2px; }
+.nav-label { color: #9ab7ca; font-size: .69rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; padding: .4rem .2rem 0; }
+.account-name { color: #e0edf5; font-size: .94rem; overflow-wrap: anywhere; }
+.stApp .stSidebar hr { border-color: #315065; }
+.stApp .stSidebar .stCaptionContainer { color: #bad0dd; }
+
+/* Shared action sizing. Avoid header, segmented controls and icon-only tools. */
+.stApp :is(.stButton, .stLinkButton, .stDownloadButton, .stFormSubmitButton, .stPopover) :is(button, a),
+.stApp .stFileUploader button[kind="secondary"] {
+  min-height: 2.65rem;
+  height: auto;
+  padding: .54rem 1rem;
+  font-weight: 600;
+  border-radius: .68rem !important;
+  transition: background-color .14s ease, border-color .14s ease, box-shadow .14s ease, transform .14s ease;
+}
+.stApp :is(.stButton,.stDownloadButton,.stLinkButton,.stFormSubmitButton,.stPopover) :is(button,a) p {
+  font-size: .9375rem;
+  font-weight: 580;
+  line-height: 1.4;
+}
+.stApp .stMain :is(button,a)[kind^="secondary"] {
+  color: var(--ink);
+  border: 1px solid var(--control);
+  background: var(--surface);
+  box-shadow: 0 1px 2px #0c30410a;
+  text-decoration: none;
+}
+.stApp .stMain :is(button,a)[kind^="secondary"]:enabled:hover, .stApp .stMain a[kind^="secondary"]:hover {
+  background: var(--tint);
+  border-color: var(--teal);
+  color: var(--teal);
+}
+.stApp .stMain :is(button,a)[kind^="primary"] {
+  background: #007360;
+  color: #fff;
+  border: 1px solid #007360;
+  box-shadow: 0 2px 5px #00544622;
+}
+.stApp .stMain :is(button,a)[kind^="primary"]:not(:disabled):hover {
+  transform: translateY(-1px);
+  border-color: #005848;
+  background: #005f50;
+  box-shadow: 0 4px 10px #00544630;
+}
+.stApp .stMain :is(button,a)[kind^="tertiary"] {
+  border: 1px solid transparent;
+  background: transparent;
+  box-shadow: none;
+  color: var(--teal);
+  padding-inline: .7rem;
+  text-decoration: none;
+}
+.stApp .stMain :is(button,a)[kind^="tertiary"]:hover { background: var(--tint); }
+.stApp .stMain button[kind]:is([kind^="primary"],[kind^="secondary"]):disabled {
+  color: var(--muted);
+  background: light-dark(#e6edf1, #23394b);
+  border: 1px solid var(--line);
+  opacity: 1;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.stApp .stMain button[kind]:disabled p { color: inherit; }
+.stApp .stMain :is(button, a):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.stApp .stSidebar .stButton button {
+  background: #18384b;
+  color: #edfbff;
+  border: 1px solid #3b5d71;
+}
+.stApp .stSidebar .stButton button:hover { border-color: #78ecd2; color: #9dffe8; background: #18404b; }
+.stApp :is(.st-key-panel_steps,.st-key-panel_upload) .stButton button { min-height: 2.9rem; }
+
+/* Cards and document review */
+.stApp :is(.stVerticalBlock, .stHorizontalBlock)[class*="st-key-panel_"],
+.stApp .stVerticalBlock[class*="st-key-hit_"],
+.stApp .st-key-onboarding .stCard, .stApp .stMain .stMetric {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 1.75vw, 1.5rem);
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.stApp .stVerticalBlock[class*="st-key-hit_"] { padding: 1rem 1.2rem; }
+.stApp .stVerticalBlock[class*="st-key-hit_active"] { border-color: #4caf99; box-shadow: inset 3px 0 #088373; }
+.stApp .st-key-panel_upload [data-testid="stFileUploaderDropzone"] {
+  background: var(--soft);
+  border: 1.5px dashed light-dark(#81b3a9, #538e87);
+  min-height: clamp(165px, 18vw, 205px);
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+}
+.stApp .st-key-panel_upload [data-testid="stFileUploaderDropzone"]:hover { background: var(--tint); }
+.stApp [data-testid="stFileUploaderDropzoneInstructions"] {
+  justify-content: center; align-self: center; flex-grow: 0; min-height: 0; text-align: center;
+}
+.stApp .st-key-panel_steps img { border-radius: .75rem; }
+.stApp .st-key-panel_viewer img { border: 1px solid var(--line); border-radius: .6rem; }
+.stApp .st-key-panel_upload .stFileUploader button[kind="secondary"] {
+  background: #007360; color: white; border-color: #007360;
+}
+.stApp .st-key-panel_upload .stFileUploader button[kind="secondary"]:hover { background: #005f50; color: white; }
+/* Selected files and their two actions use separate, finger-sized controls. */
+.stApp .stFileUploader .stFileChip {
+  background: var(--surface);
+  border: 1px solid var(--control);
+  border-radius: .85rem !important;
+  color: var(--ink);
+  min-height: 3.65rem;
+  padding: .48rem .55rem .48rem .72rem;
+  gap: .75rem;
+  max-width: min(100%, 26rem);
+  box-shadow: var(--shadow);
+}
+.stApp .stFileUploader .stFileChip[aria-invalid=true] { border-color: light-dark(#ac3143, #ff8993); }
+.stApp .stFileUploader .stFileChip:not([aria-invalid=true]) > :first-child {
+  color: var(--teal);
+  background: var(--tint);
+  border-radius: .55rem;
+}
+.stApp .stFileUploader .stFileChipName { color: var(--ink); font-weight: 600; }
+.stApp .stFileUploader .stFileChip > :has(> button) {
+  position: static;
+  height: auto;
+  width: auto;
+  background: transparent;
+  flex-shrink: 0;
+  transform: none;
+  align-self: center;
+}
+.stApp .stFileUploader .stFileChip button {
+  color: var(--slate);
+  min-width: 2.1rem;
+  min-height: 2.1rem;
+  background: var(--soft) !important;
+  border-radius: 50% !important;
+}
+.stApp .stFileUploader .stFileChip button:hover {
+  color: light-dark(#a12d3b, #ffabb1);
+  background: light-dark(#ffe7e9, #502630) !important;
+}
+.stApp .stFileUploader button[aria-label="Add files"] {
+  min-width: 2.6rem;
+  min-height: 2.6rem;
+  border-radius: .72rem !important;
+  border: 1px solid var(--control) !important;
+  background: var(--surface) !important;
+  color: var(--teal);
+  align-self: center;
+}
+.stApp .stFileUploader button[aria-label="Add files"]:hover {
+  background: var(--tint) !important;
+  border-color: var(--teal) !important;
+}
+.stApp .stFileUploader [data-testid="stFileChips"] {
+  gap: .65rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.stApp .st-key-panel_upload [data-testid="stFileUploaderDropzone"]:has(.stFileChip) {
+  min-height: 9.25rem;
+}
+
+/* One accessible coverage notice, distinct from failures on individual requirements. */
+.coverage-notice {
+  background: light-dark(#fff8e9, #2a261e);
+  color: light-dark(#67430d, #f6dba7);
+  border: 1px solid light-dark(#ebd5a4, #645033);
+  border-inline-start: 4px solid light-dark(#bc720c, #edad44);
+  border-radius: .85rem;
+  padding: 1rem 1.15rem;
+  font-size: .92rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.coverage-notice strong {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  font-size: 1rem;
+  color: light-dark(#67400a, #ffe4ae);
+}
+.coverage-notice strong::before {
+  content: "!";
+  display: inline-grid;
+  place-items: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  width: 1.2rem;
+  height: 1.2rem;
+  line-height: 1;
+  font-size: .8rem;
+}
+.stApp .coverage-notice :is(p,ul,li) {
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  padding: 0;
+  margin: 0;
+}
+.stApp .coverage-notice :is(p,ul) { margin-top: .45rem; }
+.stApp .coverage-notice ul { padding-inline-start: 1.25rem; }
+.stApp .coverage-notice li + li { margin-top: .15rem; }
+
+.stApp .st-key-dashboard_actions { padding-block: .25rem; }
+.stApp [class*="st-key-record_"] .answer { font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+.stApp .st-key-history_actions > .stElementContainer:has(.stSelectbox) {
+  min-width: min(100%, 17rem);
+  flex: 1 1 17rem;
+}
+.stApp .st-key-resources { gap: .25rem; }
+.stApp .st-key-panel_assessment { column-gap: clamp(1.25rem, 3vw, 2.25rem); }
+.score-ring {
+  width: 9.4rem;
+  max-width: 100%;
+  aspect-ratio: 1;
+  padding: .8rem;
+  box-sizing: border-box;
+  border-radius: 50%;
+  margin: auto;
+  background: conic-gradient(#139879 0 var(--passed), #dd485c var(--passed) var(--decided), #ec9d32 var(--decided) 100%);
+}
+.score-ring > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+}
+.score-ring b { font-size: 1.65rem; font-weight: 720; letter-spacing: -.035em; line-height: 1.2; }
+.score-ring span { color: var(--slate); font-size: .81rem; font-weight: 550; }
+
+.stApp .stTabs [role="tablist"] { gap: 1.4rem; overflow-x: auto; }
+.stApp .stTabs [role="tab"] { color: var(--slate); min-height: 3rem; padding: 0 .1rem; }
+.stApp .stTabs [role="tab"] p { font-weight: 630; font-size: .95rem; }
+.stApp .stTabs [role="tab"][aria-selected="true"] { color: var(--teal); }
+.stApp .stTabs [role="tabpanel"] { padding-top: 1rem; }
+.hero {background:linear-gradient(112deg,#102f42 5%,#0a3c46 60%,#07584e);
+ position:relative;isolation:isolate;overflow:hidden;border-radius:18px;display:flex;
+ flex-direction:column;justify-content:center;min-height:185px;padding:25px 32px;margin:.15rem 0 .2rem}
+.art {position:absolute;right:0;top:0;height:100%;width:46%;z-index:-1;display:flex;align-items:center;justify-content:flex-end}
+.art img {height:100%;width:100%;object-fit:cover;object-position:80% center}
+.intro {width:56%}
+.stApp .stMainBlockContainer .hero h1 {font-size:clamp(1.52rem,2.6vw,2.15rem);color:white;font-weight:690;padding:0;margin:7px 0 9px;
+ line-height:1.18;letter-spacing:-.85px;overflow-wrap:anywhere}
+.hero p {font-size:16px;line-height:1.45;color:#d4e9ec;max-width:485px;margin:0}
+.eyebrow,.mini-tag {font-size:11px;text-transform:uppercase;color:#92edd6;font-weight:700;letter-spacing:1.6px}
+.eyebrow {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-tag {color:var(--teal);letter-spacing:1.15px}
+.stats {display:flex;margin-top:17px;gap:0}
+.stats>div {display:flex;flex-direction:column;align-items:flex-start;gap:5px;border-right:1px solid #ffffff40;padding:0 18px;line-height:1.15}
+.stats>div:first-child{padding-left:0}.stats>div:last-child{border:0;padding-right:0}
+.stats b {font-size:21px;font-weight:650;color:#fff}.stats span{font-size:13px;color:#c0dce1}
+.section-title h2 {color:var(--ink);font-size:20px;font-weight:680;letter-spacing:-.46px;padding:0;margin:0;line-height:1.3}
+.section-title p,.body-text {color:var(--slate);font-size:14px;line-height:1.5;overflow-wrap:anywhere;margin:5px 0 0}
+.body-text {margin:0;color:var(--ink);line-height:1.55}
+strong,b {font-weight:650}.meta {color:var(--muted);font-size:12px;letter-spacing:.15px;line-height:1.45;overflow-wrap:anywhere}
+.bychip {font-size:13px;font-weight:650;color:var(--ink);display:flex;gap:9px;align-items:center;overflow-wrap:anywhere}
+.rank {display:inline-block;padding:3px 7px;border-radius:6px;background:var(--tint);color:var(--teal);font-size:12px}
+mark {background:#fff0bd;border-radius:3px;color:#183348;padding:0 1px}
+.quote {background:var(--tint);color:var(--ink);border-left:3px solid #67bcaa;border-radius:0 8px 8px 0;
+ padding:11px 14px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.answer {font-size:17px;color:var(--ink);line-height:1.45;font-weight:560;overflow-wrap:anywhere}
+.page-text{white-space:pre-wrap;font-size:13.5px;line-height:1.55;color:var(--slate);overflow-wrap:anywhere}
+
+.chip {display:inline-block;padding:3px 8px;font-size:11px;letter-spacing:.35px;border-radius:6px;font-weight:730;flex-shrink:0}
+.pass {background:var(--tint);color:var(--teal)}.review {color:light-dark(#824705,#ffdb99);background:light-dark(#fff0ce,#56391e)}
+.fail {background:light-dark(#fce6e6,#552632);color:light-dark(#a32e35,#ffbac4)}.na {background:var(--soft);color:var(--slate)}
+.summary-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.summary-grid>div {padding:10px 11px;border:1px solid var(--line);border-radius:11px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.summary-grid b {font-size:21px;line-height:1.15;color:var(--ink)}
+.item {display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
+.item .chip {width:69px;text-align:center}.item p {margin:3px 0;font-size:13px;color:var(--slate)}
+.item a,.item a:visited{color:var(--teal);text-decoration-color:#acd1c5;font-size:13px}
+.foot {border-top:1px solid var(--line);padding:16px 0 0;margin-top:10px;font-size:12px;color:var(--muted);line-height:1.6}
+
+.stApp .st-key-suggestions button, .stApp .st-key-suggestions button p { text-align:left; justify-content:flex-start; }
+.stApp .st-key-suggestions button[kind="secondary"] { background:var(--soft); }
+.stApp .st-key-suggestions button[kind="secondary"]:hover { background:var(--tint); }
+@media(max-width:1100px) {
+  .stats > div { padding:0 12px; }
+  .art { width:42%; }
+  .hero { padding:24px; }
+  .hero p { font-size:.92rem; }
+  .breadcrumb :is(span,i) { display:none; }
+  .stApp .st-key-dashboard_actions { flex-wrap:wrap; }
+}
+@media(max-width:800px) {
+  .stApp .stMainBlockContainer { padding:4rem 1.1rem 2rem; }
+  .stApp .stAppHeader { height:3.5rem; min-height:3.5rem; background:light-dark(#f4f7fa,#0b1622); }
+  .stApp .st-key-topbar, .stApp:has(.stAppHeader [aria-controls="stSidebar"]) .st-key-topbar { padding:0; gap:.5rem; }
+  .stApp .st-key-topbar :is(.stButton, .stPopover) button[kind] { padding:.5rem .7rem; }
+  .hero { min-height:0; padding:1.3rem; }
+  .hero p { font-size:.93rem; }
+  .intro { width:100%; }
+  .art { opacity:.19; width:100%; }
+  .stApp .stMainBlockContainer .hero h1 { font-size:1.55rem; }
+  .stApp .stTabs [role="tablist"] { gap:1rem; }
+  .stApp .stTabs [role="tab"] p { font-size:.86rem; }
+  .stats { justify-content:space-between; }
+  .stats>div { padding:0 .5rem; }
+  .stats span {font-size:.77rem;line-height:1.3}
+  .stats b {font-size:1.12rem}
+  .summary-grid>div {padding:7px 2px}
+}
+@media(max-width:570px) {
+  .stApp .stMainBlockContainer { padding-inline:.88rem; }
+  .stApp .st-key-topbar .breadcrumb { display:none; }
+  .stApp .st-key-topbar { justify-content:flex-end; }
+  .stApp .st-key-history_actions, .stApp .st-key-panel_assessment, .stApp .stHorizontalBlock[class*="st-key-record_"] {
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .stApp .st-key-panel_assessment > :first-child { margin-inline:auto; }
+  .stApp .st-key-panel_assessment > :only-child { margin-inline:0; }
+  .stApp .st-key-panel_assessment > * { max-width:100%; }
+  .stApp .st-key-history_actions > .stElementContainer:has(.stSelectbox) { flex:auto; width:100%; }
+  .stApp .st-key-panel_recent .stButton button[kind] { padding-inline:.55rem; }
+  .stApp .st-key-panel_recent h2 { font-size:1.05rem; }
+  .stApp .stFileUploader .stFileChip { gap: .35rem; padding-inline: .35rem; }
+  .stApp .stFileUploader .stFileChipName { max-width: 38vw; }
+  .stApp .st-key-dashboard_actions .stButton button[kind] { padding-inline:.7rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .stApp :is(.stButton,.stPopover,.stFormSubmitButton,.stDownloadButton,.stLinkButton) :is(button,a)[kind],
+  .stApp .st-key-route [role=radiogroup] label { transition:none; transform:none; }
+}

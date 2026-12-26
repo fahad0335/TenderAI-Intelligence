@@ -1,0 +1,64 @@
+# Shared typography and controls. Streamlit's Settings menu controls appearance.
+[client]
+toolbarMode = "viewer"
+
+[theme]
+baseRadius = "0.85rem"
+buttonRadius = "0.68rem"
+showWidgetBorder = true
+showSidebarBorder = false
+baseFontSize = 16
+headingFontSizes = ["32px", "24px", "20px", "17px", "15px", "14px"]
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 650
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#006E60"
+backgroundColor = "#F4F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#132F41"
+linkColor = "#00685B"
+borderColor = "#D4E0E7"
+codeBackgroundColor = "#E8F0F4"
+codeTextColor = "#155D58"
+greenColor = "#007568"
+redColor = "#AC3143"
+orangeColor = "#AB5500"
+grayColor = "#536979"
+chartCategoricalColors = ["#007568", "#B42C3C", "#B85B00", "#687684"]
+dataframeBorderColor = "#D8E4E8"
+dataframeHeaderBackgroundColor = "#EAF1F5"
+dataframeHeaderTextColor = "#183C50"
+
+[theme.dark]
+primaryColor = "#087566"
+backgroundColor = "#0B1622"
+secondaryBackgroundColor = "#132536"
+textColor = "#EFF6FA"
+linkColor = "#76E4CC"
+borderColor = "#30485A"
+codeBackgroundColor = "#193043"
+codeTextColor = "#A8F1E0"
+greenColor = "#53DEB5"
+redColor = "#FF8993"
+orangeColor = "#FFBE6B"
+grayColor = "#ACC1CF"
+chartCategoricalColors = ["#46CEAC", "#FF8495", "#FFBB62", "#96B4C8"]
+dataframeBorderColor = "#30485A"
+dataframeHeaderBackgroundColor = "#203749"
+dataframeHeaderTextColor = "#EFF6FA"
+
+[theme.sidebar]
+backgroundColor = "#0E2637"
+secondaryBackgroundColor = "#18384B"
+textColor = "#EEF7FB"
+primaryColor = "#61E7C7"
+linkColor = "#99EADB"
+borderColor = "#355468"
+codeBackgroundColor = "#1C4152"
+codeTextColor = "#B2F4E7"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
