@@ -1,0 +1,37 @@
+name: Offline checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      HF_HUB_OFFLINE: "1"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+      STREAMLIT_SERVER_ENABLE_AGENT_API: "false"
+      TENDERAI_SHARED_SAMPLE: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.14.0"
+          enable-cache: false
+      - name: Install Python and locked dependencies
+        run: |
+          uv python install 3.12
+          uv sync --locked --python 3.12
+          uv pip check
+      - name: Check syntax
+        run: uv run --locked python -m compileall -q modules src tests streamlit_app.py app.py __main__.py
+      - name: Verify recorded benchmark metrics
+        run: uv run --locked python tests/check_reference.py
+      - name: Validate imports, temporary SQLite, guest UI, HTTP startup and unit tests
+        run: uv run --locked python -m modules.m10_deployment.verify_setup --tests
+      - name: Check default viewer controls
+        run: uv run --locked python -m unittest modules.m09_dashboard.test_control_ui -v
